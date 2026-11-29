@@ -1,0 +1,19 @@
+# makepkg: build artifacts
+/src/
+/pkg/
+*.pkg.tar.*
+*.log
+
+# makepkg: git sources cache (stable-diffusion.cpp, ggml)
+/sdcpp/
+/ggml/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local working files
+/.dev/
+*.part
